@@ -1,9 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/rootcoder/epgtv/main/
-guide.xml.gz,https://github.com/LITUATUI/M3UPT/raw/main/EPG/epg-pt.xml.xz"
-#EXTINF:,Sinal=🔴(OFF)/🟠(ERRO)/🟡(BUFFER)/🟢(ON)/🔵(YT)/🟣(TWICH)
-http://
-#################################################################################
-Canais ABERTO
+#EXTM3U 
 #EXTINF:-1 tvg-id="Globo" tvg-name="Globo" tvg-logo="https://imgur.com/waZJG1M.png"
 group-title="Canais ABERTO",🟢Globo Liberal Belém HD
 http://xcui.vitvabc.xyz:8880/laok300/8pEZjdeMPad7/33737
